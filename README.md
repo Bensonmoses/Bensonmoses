@@ -1,4 +1,4 @@
-# Hi, I'm Benson Moses Palaparthi
+# Hi, I'm Benson P
 
 **Senior IBM MQ & App Connect Enterprise (ACE) Engineer** · Enterprise Messaging & Integration
 
